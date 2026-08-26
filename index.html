@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charusat Collge Club Show Cage Page</title>
+<style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: Arial,sans-serif;
+    }
+    
+    body{
+        background-color: white;
+        color: brown;
+    }
+    
+    header{
+        background-color: blue;
+        color: white;
+        padding: 20px;
+    }
+    
+    header h1{
+        margin: 10px;
+    }
+
+    nav ul{
+        display: flex;
+        list-style: none;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    nav ul li a{
+        color: white;
+        text-decoration: none;
+        padding: 8px 12px;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+
+    nav ul li a:hover{
+        background-color: #0066cc;
+        border-radius: 5px;
+    }
+
+    .clubs {
+        display: flex;
+        justify-content: space-around;
+        margin: 40px 20px;
+    }
+
+    .club-card{
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        width: 30%;
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .club-card img{
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .club-card h3{
+        margin-bottom: 10px;
+        color: #004080;
+    }
+
+    .club-card p{
+        margin-bottom: 15px;
+    }
+
+    .club-card button{
+        background-color: #004080;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .club-card button:hover{
+        background-color: #0066cc;
+    }
+
+    .club-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+    
+    .gallery{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 40px 20px;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      border-color: #004080;
+    }
+
+    footer {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>CHARUSAT</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Clubs</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="clubs">
+    <div class="club-card">
+      <img src="Technical-club.jpg" alt="Technical Club">
+      <h3>Technical Club</h3>
+      <p>Engage in workshops, seminars, and technical events to enhance your skills.</p>
+      <button>View Details</button>
+    </div>
+    <div class="club-card">
+      <img src="Coding-Club.jpg" alt="Coding Club">
+      <h3>Coding Club</h3>
+      <p>Sharpen your programming skills with coding challenges and hackathons.</p>
+      <button>View Details</button>
+    </div>
+    <div class="club-card">
+      <img src="Robotics.jpg" alt="Robotics Club">
+      <h3>Robotics Club</h3>
+      <p>Build and program robots while exploring automation and AI concepts.</p>
+      <button>View Details</button>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <img src="coding.jpg" alt="Activity 1">
+    <img src="robo1.jpg" alt="Activity 2">
+    <img src="tech.jpg" alt="Activity 3">
+    <img src="coding2.jpg" alt="Activity 4">
+  </section>
+
+   <footer>
+    CHARUSAT, Anand <br>
+    College Club Activities - 2026
+  </footer>
+</body>
+</html>
